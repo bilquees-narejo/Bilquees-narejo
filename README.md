@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Bilquees 👋
 
-<!--
-**bilquees-narejo/Bilquees-narejo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**MBA Finance | Aspiring Data Analyst** based in Karachi, Pakistan
 
-Here are some ideas to get you started:
+I turn financial and business data into clear insights and interactive dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **Data Visualization:** Power BI, DAX
+- **Databases:** SQL
+- **Analysis:** Advanced Excel, Python (learning)
+- **Domain:** Financial Analysis, Business Analysis
+
+## 📊 Projects
+Coming soon: my Power BI and SQL projects will appear here.
+
+## 📫 Connect with me
+- LinkedIn: [Bilquees Narejo](https://www.linkedin.com/in/bilquees-narejo-a5a213382)
+
+## 🎯 Currently
+- Building data analytics projects
+- Learning Python (Pandas)
+- Open to entry-level Financial / Business Analyst roles
